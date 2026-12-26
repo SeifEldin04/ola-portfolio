@@ -47,6 +47,17 @@
       color: inherit;
     }
 
+    .flag {
+      font-size: 0.85em;
+    }
+
+    .flag img.emoji {
+      width: 1em;
+      height: 1em;
+      display: inline-block;
+      vertical-align: -0.12em;
+    }
+
     /* =========================================================
          NAVBAR
       ========================================================= */
@@ -1045,6 +1056,7 @@
     }
   </style>
 </head>
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@latest/dist/twemoji.min.js"></script>
 
 <body>
   <!-- =========================================================
@@ -1243,7 +1255,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>Artistico Furniture</h3>
+                  <h3>Artistico Furniture <span class="flag">🇪🇬</span></h3>
                 </div>
 
                 <span class="project-category"> Digital Marketer </span>
@@ -1326,7 +1338,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>FTMNT</h3>
+                  <h3>FTMNT <span class="flag">🇪🇬</span></h3>
                 </div>
 
                 <span class="project-category"> Digital Marketer </span>
@@ -1426,7 +1438,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>SYNOVIA</h3>
+                  <h3>SYNOVIA <span class="flag">🇪🇬</span></h3>
                 </div>
 
                 <span class="project-category">
@@ -1435,7 +1447,7 @@
               </div>
 
               <p class="project-description">
-                Led the business as General Manager while managing the
+                Led the business as Project Manager while managing the
                 complete digital marketing function, including paid
                 advertising, media buying, content creation, creative
                 direction and photoshoot production, and SEO. Developed
@@ -1500,7 +1512,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>DEPI</h3>
+                  <h3>DEPI <span class="flag">🇪🇬</span></h3>
                 </div>
 
                 <span class="project-category"> Digital Marketer </span>
@@ -1552,7 +1564,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>Protek</h3>
+                  <h3>Protek <span class="flag">🇸🇦</span></h3>
                 </div>
 
                 <span class="project-category"> Digital Marketer </span>
@@ -1586,7 +1598,7 @@
                 <h4>Content Links</h4>
 
                 <div class="links-list">
-                  <a href="https://docs.google.com/spreadsheets/d/1cMlljUT6tRek9giAGjgcDvE4ApQSfkImngm3BQEmEGw/edit?usp=sharing"
+                  <a href="https://docs.google.com/spreadsheets/d/1w65wpQHVRllxGz3y9_Dgp3mqLJzZzM8Re_qmU8ryxAs/edit?usp=sharing"
                     target="_blank">
                     Monthly Report ↗
                   </a>
@@ -1630,7 +1642,7 @@
             <div class="project-info">
               <div class="project-title-row">
                 <div>
-                  <h3>Aziz Smart Space</h3>
+                  <h3>Aziz Smart Space <span class="flag">🇪🇬</span></h3>
                 </div>
 
                 <span class="project-category"> Digital Marketer </span>
@@ -1755,5 +1767,11 @@
     });
   </script>
 </body>
+<script>
+  twemoji.parse(document.body, {
+    folder: 'svg',
+    ext: '.svg'
+  });
+</script>
 
 </html>
